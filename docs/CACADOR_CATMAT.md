@@ -72,3 +72,18 @@ Em Admin → Extensões, selecione Caçador de CATMAT. Informe e-mail, prazo/uni
 Uma nova cortesia gera outra chave CMT sem dispositivo vinculado, cancela as chaves CMT anteriores ativas/expiradas do mesmo e-mail e inicia o prazo na nova emissão. Não soma validade antiga e não cancela IRP/BT ou licenças de outros e-mails. Cancelamento, chave nova e eventos ficam na mesma transação. E-mail é enviado depois; falha de envio não invalida a chave retornada ao administrador.
 
 O painel permite bloquear, desbloquear, renovar e liberar a associação de uma licença CMT. As rotas rejeitam IDs pertencentes a outros produtos. A liberação não deve ser usada para contornar vencimento ou criar um novo teste.
+
+# Extensão 1.4.2 — manual e navegação (22/11/2026)
+
+## Escolha da unidade e retorno — versão 1.4.2
+
+1. Na lista do PDM ou nos detalhes, clique na unidade verde desejada. Apenas uma fica destacada; o seletor acompanha a escolha.
+2. No PDM, marque os itens e clique em Enviar para a planilha. Nos detalhes, clique em + Planilha.
+3. O item chega à planilha com somente a unidade escolhida. O campo Unidade permite revisar ou alterar a seleção; Excel, CSV e Copiar tabela levam somente esse valor.
+4. Preencher preços mantém a unidade selecionada. Sem compras nessa unidade, informa que não há preço, sem escolher outra unidade.
+5. Reenviar um item já salvo com outra unidade substitui a unidade e remove o preço/fonte antigos.
+6. Use ← Voltar junto à trilha para retornar uma etapa. O filtro do PDM é preservado durante a navegação. Sem etapa anterior, retorna à tela inicial.
+
+Não foi feita inspeção visual no Chrome nesta revisão. Os testes automatizados da ajuda e os testes de navegação/seleção verificam o comportamento descrito.
+
+O licenciamento e as rotas de pagamento não foram alterados por esta atualização. Manual embutido: 44 seções. Pacote atual: cacador-catmat-1.4.2.zip.
