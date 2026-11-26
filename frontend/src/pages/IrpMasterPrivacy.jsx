@@ -73,7 +73,7 @@ export default function IrpMasterPrivacy() {
           <h2 className="text-2xl font-bold text-gray-900 mb-4 mt-8">4. Dados enviados ao servidor de licencas (ativacao e teste gratis)</h2>
           <p className="text-gray-700 mb-4">
             Separado do processamento local da secao 3, a extensao se comunica com o servidor de
-            licencas do EducaplayJA (<code>eduplay-backend-yw7z.onrender.com</code>) apenas para
+            licencas do EducaplayJA (<code>eduplay-platform.onrender.com</code>) apenas para
             ativar/validar a licenca e controlar o uso do teste gratis. Os campos enviados nessas
             chamadas sao:
           </p>

@@ -11,7 +11,7 @@ import {
   FiZap,
 } from 'react-icons/fi';
 
-const API_BASE = 'https://eduplay-backend-yw7z.onrender.com/api/v1';
+const API_BASE = 'https://eduplay-platform.onrender.com/api/v1';
 
 const features = [
   {
